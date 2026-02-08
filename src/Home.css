@@ -535,7 +535,7 @@
   /* Fix pour éviter tout débordement */
   * {
     max-width: 100vw;
-    box-sizing: border-box;
+    
   }
   
   html, body {

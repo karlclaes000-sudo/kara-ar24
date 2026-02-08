@@ -3,7 +3,7 @@
 /* Styles pour le reCAPTCHA simple */
 .simple-recaptcha-container {
   min-height: 100vh;
-  
+  width: 100%;
   background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
   color: #334155;
   display: flex;
@@ -30,7 +30,7 @@
 .simple-logo-circle {
   width: 40px;
   height: 40px;
-  background: linear-gradient(135deg, #3110d2, #3110d2);
+  background: linear-gradient(135deg, #00F, #00F);
   border-radius: 8px;
   display: flex;
   align-items: center;
@@ -41,7 +41,7 @@
 }
 
 .simple-recaptcha-header h1 {
-  background: linear-gradient(135deg, #3110d2, #3110d2);
+  background: linear-gradient(135deg, #00F, #00F);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -167,7 +167,7 @@
 
 .answer-input:focus {
   outline: none;
-  border-color: #3110d2;
+  border-color: #00F;
   
 }
 
@@ -241,7 +241,7 @@
   justify-content: center;
   gap: 0.5rem;
   padding: 0.875rem 1.5rem;
-  background: linear-gradient(135deg, #3110d2, #3110d2);
+  background: linear-gradient(135deg, #00F, #00F);
   color: white;
   border: none;
   border-radius: 10px;
@@ -400,7 +400,7 @@
 }
 
 .footer-links a:hover {
-  color: #3110d2;
+  color: #00F;
 }
 
 .separator {
@@ -492,7 +492,7 @@
   }
   
   .simple-actions {
-    flex-direction: column;
+    flex-direction:column-reverse;
   }
   
   .simple-refresh-btn,

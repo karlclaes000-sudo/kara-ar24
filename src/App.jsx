@@ -26,7 +26,7 @@ function App() {
 
   return (
     <div className="app">
-      {/* {loading ? (
+      {loading ? (
         <div className="loading-screen">
           
         </div>
@@ -41,14 +41,10 @@ function App() {
             <Route path="/" element={<Home />} />
           </Routes>
         </BrowserRouter>
-      )} */}
+      )}
 
 
-<BrowserRouter>
-          <Routes>
-            <Route path="/" element={<Home />} />
-          </Routes>
-        </BrowserRouter>
+      
     </div>
   );
 }
