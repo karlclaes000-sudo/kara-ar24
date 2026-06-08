@@ -299,7 +299,7 @@ function RecaptchaPage({ onVerify, isVerified }) {
           <a href="#terms">Conditions</a>
         </div>
         <div className="footer-copyright">
-          Protégé par reCAPTCHA • © {new Date().getFullYear()} Recatcha
+          Protégé par reCAPTCHA • © {new Date().getFullYear()} Recaptcha
         </div>
       </div>
 
