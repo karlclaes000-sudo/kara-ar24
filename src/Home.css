@@ -36,13 +36,8 @@
   .login-header {
     padding: 30px 40px 20px;
     border-bottom: 1px solid #eaeaea;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
-    display: flex;
-
-  }
+    text-align: center;
+}
   
   .login-header h1 {
     color: #00F;
@@ -50,7 +45,7 @@
     font-size: 28px;
     font-weight: 600;
     margin: 0;
-    text-align: left;
+   
   }
   
   /* Carte d'information */
@@ -117,7 +112,7 @@
     display: block;
     margin-bottom: 8px;
     font-weight: 600;
-    color: rgb(84, 84, 231);
+    color:#00F;
     font-size: 14px;
     font-family: "Barlow", sans-serif !important;
 
@@ -554,3 +549,152 @@
  .footer{
     background-color: white;
  }
+
+ /* Section des 6 services */
+.services-section {
+  width: 100%;
+  padding: 15px 0;
+  background-color: transparent;
+  margin: 0;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.services-container {
+  max-width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: nowrap;
+  padding: 0 20px;
+}
+
+.service-card {
+  background: transparent;
+  border-radius: 8px;
+  padding: 5px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  box-shadow: none;
+  flex: 1;
+  min-width: 0;
+}
+
+.service-card:hover {
+  transform: translateY(-2px);
+}
+
+.service-image {
+  width: 100%;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0;
+}
+
+/* Forcer toutes les images à avoir la même taille */
+.service-image img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  display: block;
+}
+
+/* Supprimer les titres si vous ne voulez pas de texte */
+.service-title {
+  display: none;
+}
+
+/* Responsive design - garder la même taille sur tous les écrans */
+@media (max-width: 1024px) {
+  .service-image {
+    height: 45px;
+  }
+  
+  .service-image img {
+    width: 35px;
+    height: 35px;
+  }
+  
+  .services-container {
+    gap: 3px;
+    padding: 0 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .service-image {
+    height: 40px;
+  }
+  
+  .service-image img {
+    width: 30px;
+    height: 30px;
+  }
+  
+  .services-container {
+    gap: 2px;
+    padding: 0 10px;
+  }
+  
+  .service-card {
+    padding: 3px;
+  }
+}
+
+@media (max-width: 480px) {
+  .service-image {
+    height: 35px;
+  }
+  
+  .service-image img {
+    width: 25px;
+    height: 25px;
+  }
+  
+  .services-container {
+    gap: 2px;
+    padding: 0 8px;
+  }
+  
+  .service-card {
+    padding: 2px;
+  }
+}
+/* Message d'erreur */
+.error-message {
+  background-color: #fee2e2;
+  color: #dc2626;
+  padding: 12px 20px;
+  margin: 0 40px 20px 40px;
+  border-radius: 8px;
+  font-size: 14px;
+  text-align: center;
+  border: 1px solid #fecaca;
+  animation: shake 0.5s ease;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  75% { transform: translateX(5px); }
+}
+
+/* Responsive pour le message d'erreur */
+@media (max-width: 768px) {
+  .error-message {
+    margin: 0 20px 20px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .error-message {
+    margin: 0 15px 15px 15px;
+    padding: 10px 15px;
+    font-size: 13px;
+  }
+}
