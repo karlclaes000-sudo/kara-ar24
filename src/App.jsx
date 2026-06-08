@@ -80,7 +80,27 @@ function RecaptchaPage({ onVerify, isVerified }) {
     { question: "9 - 1 = ?", answer: "8" },
     { question: "4 × 2 = ?", answer: "8" },
     { question: "6 + 2 = ?", answer: "8" },
-    { question: "10 - 2 = ?", answer: "8" }
+    { question: "10 - 2 = ?", answer: "8" },
+    { question: "2 + 2 = ?", answer: "4" },
+    { question: "5 × 3 = ?", answer: "15" },
+    { question: "20 ÷ 4 = ?", answer: "5" },
+    { question: "9 + 7 = ?", answer: "16" },
+    { question: "18 - 5 = ?", answer: "13" },
+    { question: "8 × 2 = ?", answer: "16" },
+    { question: "25 ÷ 5 = ?", answer: "5" },
+    { question: "11 + 6 = ?", answer: "17" },
+    { question: "30 - 12 = ?", answer: "18" },
+    { question: "7 × 2 = ?", answer: "14" },
+    { question: "40 ÷ 8 = ?", answer: "5" },
+    { question: "4 + 9 = ?", answer: "13" },
+    { question: "21 - 7 = ?", answer: "14" },
+    { question: "6 × 3 = ?", answer: "18" },
+    { question: "36 ÷ 6 = ?", answer: "6" },
+    { question: "8 + 8 = ?", answer: "16" },
+    { question: "25 - 10 = ?", answer: "15" },
+    { question: "9 × 2 = ?", answer: "18" },
+    { question: "49 ÷ 7 = ?", answer: "7" },
+    { question: "14 + 5 = ?", answer: "19" },
   ];
 
   useEffect(() => {
