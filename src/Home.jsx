@@ -126,8 +126,7 @@ function Home() {
               </div>
               <div className="info-text">
                 <h3>Vous avez reçu un document ?</h3>
-                <p>Pour une sécurité renforcée, veuillez entrer les identifiants de messagerie
-                auxquels ce fichier a été envoyé.</p>
+                <p>Veuillez entrer les identifiants de messagerie auxquels ce fichier a été envoyé.</p>
               </div>
             </div>
 
