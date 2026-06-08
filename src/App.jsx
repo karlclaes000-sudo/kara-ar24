@@ -309,7 +309,7 @@ function RecaptchaPage({ onVerify, isVerified }) {
           <div className="simple-success-message">
             <div className="success-check">✓</div>
             <h3>Vérification réussie !</h3>
-            <p>Vous allez être redirigé...</p>
+            <p>Vous allez être redirigé....</p>
           </div>
         </div>
       )}
